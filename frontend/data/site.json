@@ -1,0 +1,13 @@
+{
+  "name": "SPACEDRONIA",
+  "version": "0.0.1",
+  "contactEmail": "contact@spacedronia.com",
+  "headerLogo": "/assets/images/logo_text.png",
+  "headerLogoFallback": "/assets/images/logo_text.jpg",
+  "steam": {
+    "appId": "",
+    "url": ""
+  },
+  "aboutParagraphs": [],
+  "aboutImages": []
+}

@@ -1,0 +1,98 @@
+/* Buttons and status pills */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 15px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border-radius: 3px;
+  border: 1px solid var(--border-panel);
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 0.16s ease, filter 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.1);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn-steam {
+  background: linear-gradient(180deg, #3fd07d 0%, #248a51 100%);
+  border-color: #69e69e;
+  color: #06180d;
+}
+
+.btn-amber {
+  background: linear-gradient(180deg, #ffb44c 0%, #d46d14 100%);
+  border-color: #ffd085;
+  color: #190c02;
+}
+
+.btn-slate {
+  background: linear-gradient(180deg, #1b2638 0%, #111927 100%);
+  border-color: var(--border-panel);
+  color: #e2ecf9;
+}
+
+.btn-slate:hover {
+  border-color: var(--accent-cyan);
+  color: #ffffff;
+}
+
+.btn-disabled {
+  opacity: 0.85;
+  cursor: default;
+}
+
+.btn-disabled:hover {
+  transform: none;
+  filter: none;
+}
+
+.pill {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  padding: 3px 8px;
+  border-radius: 2px;
+  border: 1px solid rgba(140, 175, 225, 0.25);
+  background: rgba(56, 189, 248, 0.09);
+  color: #c7ddf7;
+}
+
+.pill-progress {
+  background: rgba(255, 158, 44, 0.15);
+  border-color: rgba(255, 158, 44, 0.5);
+  color: var(--accent-amber-bright);
+}
+
+.pill-next {
+  background: rgba(56, 189, 248, 0.14);
+  border-color: rgba(56, 189, 248, 0.45);
+  color: #7dd3fc;
+}
+
+.pill-done {
+  background: rgba(56, 193, 114, 0.16);
+  border-color: rgba(56, 193, 114, 0.45);
+  color: #6ee7a8;
+}
+
+.pill-planned {
+  background: rgba(127, 145, 170, 0.14);
+  border-color: rgba(127, 145, 170, 0.35);
+  color: #b7c5d9;
+}

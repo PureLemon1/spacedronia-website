@@ -1,0 +1,17 @@
+name = "spacedronia-api"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+ENVIRONMENT = "production"
+ALLOWED_ORIGIN = "https://spacedronia.com"
+
+# Uncomment when you need a database or file bucket later:
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "spacedronia-db"
+# database_id = ""
+#
+# [[r2_buckets]]
+# binding = "MEDIA_BUCKET"
+# bucket_name = "spacedronia-media"

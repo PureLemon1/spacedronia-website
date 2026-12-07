@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spacedronia</title>
+  <meta name="description" content="Spacedronia" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/favicon_io/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="64x64" href="/assets/images/favicon_io/favicon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon_io/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon_io/favicon-16x16.png" />
+  <link rel="icon" type="image/x-icon" href="/assets/images/favicon_io/favicon.ico" />
+  <link rel="manifest" href="/assets/images/favicon_io/site.webmanifest" />
+  <link rel="stylesheet" href="/src/css/main.css" />
+  <link rel="stylesheet" href="/src/css/pages/home.css" />
+  <link rel="stylesheet" href="/src/css/pages/blog.css" />
+</head>
+<body>
+  <canvas id="starfield-bg" aria-hidden="true"></canvas>
+
+  <div class="sticky-chrome" id="sticky-chrome">
+    <div id="site-header"></div>
+  </div>
+
+  <main class="page-shell page-main">
+    <div class="dashboard-grid">
+      <div class="stack">
+        <section class="panel">
+          <div class="panel-header"><h2 class="panel-title">About</h2></div>
+          <div class="panel-body" id="about-body"></div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-header"><h2 class="panel-title">Updates &amp; Blog</h2></div>
+          <div class="panel-body">
+            <div id="home-updates" class="stack"></div>
+          </div>
+          <div class="panel-footer">
+            <a href="/blog">Blog / Log &rarr;</a>
+            <a href="/updates">Updates &rarr;</a>
+          </div>
+        </section>
+      </div>
+
+      <div class="stack">
+        <a href="/wiki" class="panel panel-blueprint panel-link-card">
+          <div class="panel-header">
+            <h2 class="panel-title">Wiki</h2>
+            <span class="pill">COMING SOON</span>
+          </div>
+          <div class="panel-body wiki-hero-body">
+            <span class="wiki-hero-word">WIKI</span>
+            <span class="empty-note">Coming soon.</span>
+          </div>
+          <div class="panel-footer">
+            <span class="footer-link-text">Wiki &rarr;</span>
+          </div>
+        </a>
+
+        <div id="steam-widget-slot"></div>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script type="module" src="/src/js/pages/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "spacedronia-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Official Spacedronia website — Vanilla HTML, CSS, JS & JSON frontend + Cloudflare Worker backend scaffold",
+  "scripts": {
+    "dev": "node dev-server.js",
+    "dev:backend": "npm --prefix backend run dev",
+    "deploy:backend": "npm --prefix backend run deploy"
+  }
+}

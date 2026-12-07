@@ -1,0 +1,13 @@
+# Backend local dev / dependencies (only needed if you run Wrangler)
+backend/node_modules/
+backend/.wrangler/
+
+# Environment & secrets
+.env
+.env.*
+.dev.vars
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log

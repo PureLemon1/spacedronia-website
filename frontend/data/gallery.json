@@ -1,0 +1,23 @@
+{
+  "items": [
+    {
+      "title": "Chemical Thruster",
+      "type": "image",
+      "src": "/assets/images/chemical_thruster.png",
+      "fallbackSrc": "/assets/images/chemical_thruster.jpg"
+    },
+    {
+      "title": "Drilling",
+      "type": "image",
+      "src": "/assets/images/drilling.jpg",
+      "fallbackSrc": "/assets/images/drilling.png"
+    },
+    {
+      "title": "Flying",
+      "type": "gif",
+      "src": "/assets/videos/flying.gif",
+      "videoFallback": "/assets/videos/flying.mp4",
+      "webmFallback": "/assets/videos/flying.webm"
+    }
+  ]
+}

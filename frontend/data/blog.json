@@ -1,0 +1,129 @@
+{
+  "posts": [
+    {
+      "id": "001-what-is-spacedronia",
+      "number": 1,
+      "title": "What is Spacedronia",
+      "date": "07.12.2026",
+      "author": "",
+      "thumbnail": "/assets/images/chemical_thruster.png",
+      "tags": [
+        "devlog",
+        "steam"
+      ],
+      "summary": "Hello there and welcome to Spacedronia. This log is something I keep updating while I update the game.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hello there and welcome to Spacedronia. This log is something I keep updating while I update the game. The game is in good shape, but still lacking content. The simulator & sandbox world is already very interesting and it is good to interact with it."
+        },
+        {
+          "type": "paragraph",
+          "text": "You build a drone block-by-block in the Garage. Tune your drone to withstand coming attacks. Whether you like to build a glass cannon or a tank, everything is possible, and why build only one when you can build a whole fleet?"
+        },
+        {
+          "type": "image",
+          "src": "/assets/images/chemical_thruster.png",
+          "caption": ""
+        },
+        {
+          "type": "paragraph",
+          "text": "Most of the parts are upgradeable. Upgrades are without limits and you are free to combine them. Feel free to boost your turrets to the maximum."
+        },
+        {
+          "type": "paragraph",
+          "text": "You are not locked to just one planet. There is a whole galaxy for you to conquer."
+        },
+        {
+          "type": "image",
+          "src": "/assets/images/drilling.jpg",
+          "caption": ""
+        },
+        {
+          "type": "heading",
+          "text": "What is going on with Steam?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Spacedronia is currently going through the Steam review process. I am going to build the Steam page as quickly as possible and will update back here when that happens. Valve's review might take up to 45 business days. At least 40 days left."
+        },
+        {
+          "type": "paragraph",
+          "text": "I made a wiki for this website, but I am still unsure if I am going to use it. I think there should be all the instructions you need in the game. Maybe this wiki could be a community-built project? Not sure yet."
+        },
+        {
+          "type": "gif",
+          "src": "/assets/videos/flying.gif",
+          "videoFallback": "/assets/videos/flying.mp4",
+          "webmFallback": "/assets/videos/flying.webm",
+          "caption": ""
+        },
+        {
+          "type": "heading",
+          "text": "When can you play Spacedronia?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Playing Spacedronia is going to take a while - sorry about that. I would never sell a half-finished product and this IS NOT ready yet. Why am I on the run so early? I am curious if this game ends up on any player's wishlist to build a hype and stuff. I should probably also make a Discord for you to share your ideas! I have already received amazing ideas from Reddit, but to get them to work in the game and testing will take time."
+        },
+        {
+          "type": "heading",
+          "text": "I am very slow at drawing"
+        },
+        {
+          "type": "paragraph",
+          "text": "Why is the game pixel art? I think I can make quite good pixel art. I am not an amazing artist, but I can colour stuff within the lines. It will however take time, and because the game has multiple parts, customising each takes some time. How will I make the art look good in the game? -> Lighting. Even very simple visuals become quite good looking when applying the normal map and point lights."
+        },
+        {
+          "type": "heading",
+          "text": "Sound design"
+        },
+        {
+          "type": "paragraph",
+          "text": "I love game sounds, but the problem is I am never happy with any sound. However, I have stopped doubting the sounds too much and I simply \"push them in\". The sounds will be changed later if they feel \"annoying\". I am also composing music and currently doing the trailer. So far MuseScore is all I got, but it is better than nothing. Later on I wish to start learning some kind of DAW, but so far I am way too busy to do any more than I currently am."
+        },
+        {
+          "type": "heading",
+          "text": "How I feel?"
+        },
+        {
+          "type": "paragraph",
+          "text": "I would like to push so much more content here and on all the social medias out there, but it feels a bit stupid to do so when there is nothing for players to hang onto. I need the wishlist and THEN I can comfortably start showing more."
+        },
+        {
+          "type": "heading",
+          "text": "Socials"
+        },
+        {
+          "type": "paragraph",
+          "text": "If you are curious, I have YouTube, X, TikTok, and Reddit. Everything can be searched using @spacedronia."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "YouTube (@spacedronia)",
+              "url": "https://www.youtube.com/@spacedronia"
+            },
+            {
+              "label": "X (@spacedronia)",
+              "url": "https://x.com/spacedronia"
+            },
+            {
+              "label": "TikTok (@spacedronia)",
+              "url": "https://www.tiktok.com/@spacedronia"
+            },
+            {
+              "label": "Reddit (@spacedronia)",
+              "url": "https://www.reddit.com/user/spacedronia"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "I wish everyone who ever sees this a Merry Christmas and Happy New Year in advance!"
+        }
+      ]
+    }
+  ]
+}
