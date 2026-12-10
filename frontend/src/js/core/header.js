@@ -1,9 +1,10 @@
-// Sticky header renderer & logo fallback handler
+// Sticky header renderer, logo fallback & mobile 3-line menu toggle
 import { esc } from './html.js';
 
 const NAV_ITEMS = [
   { id: 'home', label: 'Game', href: '/' },
   { id: 'updates', label: 'Updates', href: '/updates' },
+  { id: 'blueprints', label: 'Blueprints', href: '/blueprints' },
   { id: 'wiki', label: 'Wiki', href: '/wiki' },
   { id: 'gallery', label: 'Gallery', href: '/gallery' },
 ];
@@ -14,7 +15,7 @@ export function mountHeader(site, activePage) {
 
   const navHtml = NAV_ITEMS.map((item) => {
     const cls = item.id === activePage ? 'nav-tab active' : 'nav-tab';
-    return `<a href="${item.href}" class="${cls}">${esc(item.label)}</a>`;
+    return `<a href="${item.href}" class="${cls}"><span>${esc(item.label)}</span></a>`;
   }).join('');
 
   const brandHtml = site.headerLogo
@@ -26,13 +27,71 @@ export function mountHeader(site, activePage) {
     <header class="site-header">
       <div class="page-shell header-inner">
         <a href="/" class="brand" aria-label="${esc(site.name)}">${brandHtml}</a>
-        <nav class="main-nav" aria-label="Primary navigation">${navHtml}</nav>
+        <button
+          type="button"
+          id="nav-toggle"
+          class="nav-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+        <nav id="main-nav" class="main-nav" aria-label="Primary navigation">${navHtml}</nav>
       </div>
     </header>
   `;
 
   bindLogoFallback(site);
   bindStickyScroll();
+  bindMobileMenu();
+}
+
+function bindMobileMenu() {
+  const toggleBtn = document.getElementById('nav-toggle');
+  const navEl = document.getElementById('main-nav');
+  const headerEl = document.getElementById('site-header');
+  if (!toggleBtn || !navEl) return;
+
+  const setOpen = (open) => {
+    navEl.classList.toggle('is-open', open);
+    toggleBtn.classList.toggle('is-open', open);
+    toggleBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggleBtn.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
+  };
+
+  toggleBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    setOpen(!navEl.classList.contains('is-open'));
+  });
+
+  navEl.addEventListener('click', (e) => {
+    if (e.target.closest('a')) setOpen(false);
+  });
+
+  document.addEventListener('click', (e) => {
+    if (!navEl.classList.contains('is-open')) return;
+    if (headerEl && !headerEl.contains(e.target)) setOpen(false);
+  });
+
+  window.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && navEl.classList.contains('is-open')) {
+      setOpen(false);
+      toggleBtn.focus();
+    }
+  });
+
+  const desktopMq = window.matchMedia('(min-width: 861px)');
+  const onMediaChange = (e) => {
+    if (e.matches) setOpen(false);
+  };
+  if (desktopMq.addEventListener) {
+    desktopMq.addEventListener('change', onMediaChange);
+  } else if (desktopMq.addListener) {
+    desktopMq.addListener(onMediaChange);
+  }
 }
 
 function bindLogoFallback(site) {

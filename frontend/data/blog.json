@@ -7,10 +7,7 @@
       "date": "07.12.2026",
       "author": "",
       "thumbnail": "/assets/images/chemical_thruster.png",
-      "tags": [
-        "devlog",
-        "steam"
-      ],
+      "tags": [],
       "summary": "Hello there and welcome to Spacedronia. This log is something I keep updating while I update the game.",
       "blocks": [
         {
@@ -124,6 +121,26 @@
           "text": "I wish everyone who ever sees this a Merry Christmas and Happy New Year in advance!"
         }
       ]
+    },
+    {
+      "id": "002-steam-wishlist-page",
+      "number": 2,
+      "title": "Steam Wishlist Page",
+      "date": "10.12.2026",
+      "author": "",
+      "thumbnail": "",
+      "tags": [
+        "steam"
+      ],
+      "summary": "Wishlist coming soon.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Wishlist coming soon."
+        }
+      ],
+      "status": "Upcoming",
+      "statusHint": "Will be updated once the Steam page is live"
     }
   ]
 }

@@ -23,42 +23,45 @@
   </div>
 
   <main class="page-shell page-main">
-    <div class="dashboard-grid">
-      <div class="stack">
-        <section class="panel">
-          <div class="panel-header"><h2 class="panel-title">About</h2></div>
-          <div class="panel-body" id="about-body"></div>
-        </section>
-
-        <section class="panel">
-          <div class="panel-header"><h2 class="panel-title">Updates &amp; Blog</h2></div>
+    <div class="home-container">
+      <div class="home-cards-grid">
+        <section class="panel panel-clickable" id="home-updates-panel" data-href="/updates" role="link" tabindex="0" aria-label="Open Updates">
+          <div class="panel-header"><h2 class="panel-title">Updates</h2></div>
           <div class="panel-body">
             <div id="home-updates" class="stack"></div>
           </div>
-          <div class="panel-footer">
-            <a href="/blog">Blog / Log &rarr;</a>
-            <a href="/updates">Updates &rarr;</a>
-          </div>
         </section>
-      </div>
 
-      <div class="stack">
-        <a href="/wiki" class="panel panel-blueprint panel-link-card">
+        <a href="/blueprints" class="panel panel-blueprint panel-link-card">
           <div class="panel-header">
-            <h2 class="panel-title">Wiki</h2>
-            <span class="pill">COMING SOON</span>
+            <h2 class="panel-title">Blueprints</h2>
+            <span class="pill pill-progress" id="home-blueprints-pill">UPCOMING</span>
           </div>
-          <div class="panel-body wiki-hero-body">
-            <span class="wiki-hero-word">WIKI</span>
-            <span class="empty-note">Coming soon.</span>
-          </div>
-          <div class="panel-footer">
-            <span class="footer-link-text">Wiki &rarr;</span>
+          <div class="panel-body blueprints-hero-body">
+            <span class="blueprints-hero-word">BLUEPRINTS</span>
           </div>
         </a>
-
-        <div id="steam-widget-slot"></div>
       </div>
+
+      <a href="/gallery" class="panel panel-link-card" aria-label="Open Gallery">
+        <div class="panel-header">
+          <h2 class="panel-title">Gallery</h2>
+        </div>
+        <div class="panel-body">
+          <div id="home-gallery" class="home-gallery-grid"></div>
+        </div>
+      </a>
+
+      <section class="panel" id="home-socials-panel" style="display:none">
+        <div class="panel-header">
+          <h2 class="panel-title">Socials</h2>
+        </div>
+        <div class="panel-body">
+          <div id="home-socials" class="home-socials-row"></div>
+        </div>
+      </section>
+
+      <div id="steam-widget-slot"></div>
     </div>
   </main>
 

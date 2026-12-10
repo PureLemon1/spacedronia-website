@@ -38,7 +38,6 @@ export function renderWikiReader(root, articles, slug) {
           <div class="panel-body">
             <nav class="wiki-sidebar-nav" aria-label="Wiki articles">${sidebarLinks}</nav>
           </div>
-          <div class="panel-footer"><a href="/wiki">All &rarr;</a></div>
         </section>
       </aside>
 

@@ -14,7 +14,9 @@ export function padIssue(num) {
 }
 
 export function statusPillClass(status) {
-  if (status === 'In Progress' || status === 'Blog' || status === 'Log') return 'pill pill-progress';
+  if (status === 'In Progress' || status === 'Upcoming' || status === 'Blog' || status === 'Log') {
+    return 'pill pill-progress';
+  }
   if (status === 'Next Up') return 'pill pill-next';
   if (status === 'Completed') return 'pill pill-done';
   return 'pill pill-planned';

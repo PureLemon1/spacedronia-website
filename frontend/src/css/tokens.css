@@ -1,4 +1,6 @@
 /* Spacedronia Design Tokens */
+@import url('https://fonts.googleapis.com/css2?family=Aldrich&family=Chakra+Petch:wght@600;700&display=swap');
+
 :root {
   --bg-void: #070910;
   --bg-topbar: rgba(9, 13, 22, 0.92);
@@ -6,6 +8,14 @@
   --bg-panel-header: linear-gradient(180deg, #182336 0%, #101725 100%);
   --bg-panel-footer: #0c121d;
   --bg-inset: #0a0f18;
+
+  /* Spacedronia in-game menu button palette */
+  --sp-menu-panel: #121720;
+  --sp-menu-btn-bg: #1c222d;
+  --sp-menu-btn-bg-hover: #252e3d;
+  --sp-menu-btn-border: #435064;
+  --sp-menu-btn-border-hover: #6d82a3;
+  --sp-menu-btn-text: #dce4ef;
 
   --blueprint-line: rgba(90, 160, 255, 0.14);
   --blueprint-major: rgba(90, 160, 255, 0.28);
@@ -18,11 +28,14 @@
   --accent-amber-bright: #ffc45e;
   --accent-cyan: #38bdf8;
   --accent-aurora: #3dd6c6;
+  --accent-green: #4ade80;
+  --accent-red: #f87171;
 
   --text-main: #edf3fb;
   --text-body: #c2cfe0;
   --text-muted: #7f91aa;
-  --font-display: "Bahnschrift", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-menu: "Aldrich", "Chakra Petch", "Bahnschrift", "Segoe UI", system-ui, sans-serif;
+  --font-display: "Chakra Petch", "Bahnschrift", "Segoe UI", system-ui, -apple-system, sans-serif;
   --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 

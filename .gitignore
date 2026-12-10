@@ -2,6 +2,9 @@
 backend/node_modules/
 backend/.wrangler/
 
+# Local dev blueprint uploads (created by dev-server.js when testing locally)
+.local-blueprints/
+
 # Environment & secrets
 .env
 .env.*

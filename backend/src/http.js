@@ -13,6 +13,7 @@ export function jsonResponse(data, status = 200, origin = '*') {
     status,
     headers: {
       'Content-Type': 'application/json; charset=utf-8',
+      'X-Content-Type-Options': 'nosniff',
       ...corsHeaders(origin),
     },
   });

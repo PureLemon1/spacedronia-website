@@ -2,16 +2,32 @@ name = "spacedronia-api"
 main = "src/index.js"
 compatibility_date = "2026-01-01"
 
+# ZERO HIDDEN COSTS DESIGN:
+# - Uses Cloudflare Workers Free Tier + Cloudflare D1 Free Tier only (NO credit card required,
+#   hard free limits instead of pay-as-you-go billing — R2 is intentionally NOT used).
+# - ALLOW_SUBMISSIONS defaults to "false" so POST /api/blueprints and /vote return 403 Forbidden
+#   until you explicitly flip it to "true".
+# - Hard caps below protect your free tier even after you open submissions.
+
 [vars]
 ENVIRONMENT = "production"
 ALLOWED_ORIGIN = "https://spacedronia.com"
+ALLOW_SUBMISSIONS = "false"
+MAX_BLUEPRINTS = "500"
+MAX_UPLOADS_PER_HOUR = "5"
 
-# Uncomment when you need a database or file bucket later:
+# Setup steps when you are ready to deploy the API on spacedronia.com/api/*:
+#   1. cd backend && npx wrangler d1 create spacedronia-db
+#   2. Paste the database_id below and uncomment [[d1_databases]]
+#   3. npx wrangler d1 execute spacedronia-db --remote --file=./schema.sql
+#   4. npx wrangler deploy
+#
 # [[d1_databases]]
 # binding = "DB"
 # database_name = "spacedronia-db"
 # database_id = ""
 #
-# [[r2_buckets]]
-# binding = "MEDIA_BUCKET"
-# bucket_name = "spacedronia-media"
+# Optional route binding on your domain:
+# routes = [
+#   { pattern = "spacedronia.com/api/*", zone_name = "spacedronia.com" }
+# ]

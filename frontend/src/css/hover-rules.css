@@ -1,22 +1,13 @@
-/* Keep Updates/Blog, Wiki, and Gallery flat on hover (border highlight only, no rise-up) */
-body[data-page="updates"] .panel:hover,
-body[data-page="updates"] .inset-box:hover,
-body[data-page="updates"] .post-card:hover,
-body[data-page="updates"] .filter-btn:hover,
-body[data-page="updates"] .btn:hover,
-body[data-page="wiki"] .panel:hover,
-body[data-page="wiki"] .inset-box:hover,
-body[data-page="wiki"] .wiki-sidebar-link:hover,
-body[data-page="wiki"] .btn:hover,
-body[data-page="gallery"] .panel:hover,
-body[data-page="gallery"] .inset-box:hover,
-body[data-page="gallery"] .media-card:hover,
-body[data-page="gallery"] .btn:hover {
+/* Global hover rule: cards & panels NEVER rise on hover; inner content may animate subtly */
+.panel:hover,
+.inset-box:hover,
+.post-card:hover,
+.media-card:hover,
+.milestone-card:hover,
+.blueprint-card:hover {
   transform: none;
 }
 
-body[data-page="updates"] .panel::after,
-body[data-page="wiki"] .panel::after,
-body[data-page="gallery"] .panel::after {
+.panel::after {
   display: none;
 }

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blueprints — Spacedronia</title>
+  <meta name="description" content="Spacedronia Blueprints" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/favicon_io/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="64x64" href="/assets/images/favicon_io/favicon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon_io/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon_io/favicon-16x16.png" />
+  <link rel="icon" type="image/x-icon" href="/assets/images/favicon_io/favicon.ico" />
+  <link rel="manifest" href="/assets/images/favicon_io/site.webmanifest" />
+  <link rel="stylesheet" href="/src/css/main.css" />
+  <link rel="stylesheet" href="/src/css/pages/blueprints.css" />
+</head>
+<body>
+  <canvas id="starfield-bg" aria-hidden="true"></canvas>
+
+  <div class="sticky-chrome" id="sticky-chrome">
+    <div id="site-header"></div>
+  </div>
+
+  <main class="page-shell page-main">
+    <div id="blueprints-root" class="stack"></div>
+
+    <!-- Uncomment when Blueprints sharing is enabled:
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Blueprint image viewer">
+      <div class="lightbox-inner">
+        <div id="lightbox-stage" class="lightbox-stage"></div>
+        <div class="lightbox-bar">
+          <span id="lightbox-title" style="color:var(--text-body); font-size:0.9rem;"></span>
+          <button id="lightbox-close" type="button" class="btn btn-slate">Close</button>
+        </div>
+      </div>
+    </div>
+    -->
+  </main>
+
+  <div id="site-footer"></div>
+  <script type="module" src="/src/js/pages/blueprints.js"></script>
+</body>
+</html>

@@ -1,21 +1,22 @@
-// Updates & Blog hub controller
+// Updates hub controller
 import { initLayout } from '../core/layout.js';
 import { loadJson } from '../core/data.js';
 import { esc } from '../core/html.js';
 import { renderMilestoneCard, renderPostCard } from '../core/cards.js';
 
 function mountMilestones(milestones) {
+  const panelEl = document.getElementById('updates-milestones-panel');
   const listEl = document.getElementById('roadmap-list');
   const filterBar = document.getElementById('status-filters');
-  if (!listEl || !filterBar) return;
+  if (!panelEl || !listEl || !filterBar) return;
 
-  const uniqueStatuses = Array.from(new Set(milestones.map((m) => m.status).filter(Boolean)));
   if (milestones.length === 0) {
-    filterBar.style.display = 'none';
-    listEl.innerHTML = `<div class="inset-box coming-soon-box"><span class="empty-note">Coming soon.</span></div>`;
+    panelEl.style.display = 'none';
     return;
   }
 
+  panelEl.style.display = '';
+  const uniqueStatuses = Array.from(new Set(milestones.map((m) => m.status).filter(Boolean)));
   if (uniqueStatuses.length <= 1) {
     filterBar.style.display = 'none';
     listEl.innerHTML = milestones.map(renderMilestoneCard).join('');
@@ -54,7 +55,7 @@ function mountBlogPreview(posts) {
 
   listEl.innerHTML = posts.length
     ? posts.map((post) => renderPostCard(post, '/blog')).join('')
-    : `<div class="inset-box coming-soon-box"><span class="empty-note">No posts yet.</span></div>`;
+    : `<div class="inset-box coming-soon-box"><span class="empty-note">No updates yet.</span></div>`;
 }
 
 async function initUpdates() {

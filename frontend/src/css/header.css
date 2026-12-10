@@ -1,9 +1,9 @@
-/* Single sticky header, logo graphic, and navigation tabs */
+/* Single sticky header, logo graphic, Spacedronia menu buttons & mobile 3-line menu */
 .sticky-chrome {
   position: sticky;
   top: 0;
   z-index: 500;
-  background: rgba(7, 10, 18, 0.84);
+  background: rgba(7, 10, 18, 0.86);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border-subtle);
@@ -17,7 +17,7 @@
 }
 
 .site-header {
-  padding: 15px 0;
+  padding: 14px 0;
   transition: padding 0.2s ease;
 }
 
@@ -30,19 +30,20 @@
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: 16px;
+  gap: 12px 16px;
 }
 
 .brand {
   display: inline-flex;
   align-items: center;
   text-decoration: none;
+  min-width: 0;
 }
 
 .brand-logo-text {
   height: 26px;
   width: auto;
-  max-width: 72vw;
+  max-width: calc(100vw - 96px);
   display: block;
   filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.75));
   transition: height 0.2s ease, transform 0.18s ease, filter 0.18s ease;
@@ -62,51 +63,163 @@
 }
 
 .wordmark {
-  font-family: var(--font-display);
-  font-size: clamp(1.35rem, 2.5vw, 1.75rem);
-  font-weight: 800;
-  letter-spacing: 0.18em;
+  font-family: var(--font-menu);
+  font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+  font-weight: 700;
+  letter-spacing: 0.14em;
   line-height: 1;
   color: #f4f8ff;
   text-transform: uppercase;
 }
 
+/* Mobile 3-line menu toggle button (hidden on wide screens) */
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  width: 44px;
+  height: 40px;
+  padding: 0;
+  background: var(--sp-menu-btn-bg);
+  border: 1.5px solid var(--sp-menu-btn-border);
+  border-radius: 6px;
+  cursor: pointer;
+  flex-shrink: 0;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.05),
+    0 2px 6px rgba(0, 0, 0, 0.4);
+  transition: background-color 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
+}
+
+.nav-toggle:hover {
+  background: var(--sp-menu-btn-bg-hover);
+  border-color: var(--sp-menu-btn-border-hover);
+}
+
+.nav-toggle.is-open {
+  background: #232c3b;
+  border-color: var(--accent-cyan);
+  box-shadow:
+    inset 0 0 0 1px rgba(56, 189, 248, 0.28),
+    0 0 12px rgba(56, 189, 248, 0.22);
+}
+
+.nav-toggle-bar {
+  display: block;
+  width: 20px;
+  height: 2px;
+  border-radius: 1px;
+  background: var(--sp-menu-btn-text);
+  transition: transform 0.18s ease, opacity 0.14s ease, background-color 0.14s ease;
+}
+
+.nav-toggle:hover .nav-toggle-bar,
+.nav-toggle.is-open .nav-toggle-bar {
+  background: #ffffff;
+}
+
+.nav-toggle.is-open .nav-toggle-bar:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.nav-toggle.is-open .nav-toggle-bar:nth-child(2) {
+  opacity: 0;
+}
+
+.nav-toggle.is-open .nav-toggle-bar:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* Framed Spacedronia menu bar matching the game's main menu style */
 .main-nav {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 6px;
+  gap: 8px;
+  padding: 5px;
+  background: var(--sp-menu-panel);
+  border: 1.5px solid #2b3545;
+  border-radius: 9px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
 }
 
 .nav-tab {
+  position: relative;
   display: inline-flex;
   align-items: center;
-  padding: 8px 14px;
-  font-family: var(--font-display);
-  font-size: 0.88rem;
-  font-weight: 700;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  color: #d6e2f2;
-  background: linear-gradient(180deg, #1b2638 0%, #121a28 100%);
-  border: 1px solid var(--border-panel);
-  border-radius: var(--radius);
+  justify-content: center;
+  min-width: 92px;
+  padding: 8px 16px;
+  font-family: var(--font-menu);
+  font-size: 0.92rem;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  color: var(--sp-menu-btn-text);
+  background: var(--sp-menu-btn-bg);
+  border: 1.5px solid var(--sp-menu-btn-border);
+  border-radius: 6px;
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.08),
-    0 3px 10px rgba(0, 0, 0, 0.45);
-  transition: transform 0.16s ease, border-color 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
+    inset 0 1px 0 rgba(255, 255, 255, 0.05),
+    0 2px 4px rgba(0, 0, 0, 0.35);
+  transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease, box-shadow 0.14s ease;
+}
+
+.nav-tab span {
+  display: inline-block;
+  transition: transform 0.14s ease;
 }
 
 .nav-tab:hover {
-  transform: translateY(-2px);
-  border-color: var(--accent-cyan);
+  background: var(--sp-menu-btn-bg-hover);
+  border-color: var(--sp-menu-btn-border-hover);
   color: #ffffff;
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.5), 0 0 12px rgba(56, 189, 248, 0.2);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.09),
+    0 0 12px rgba(109, 130, 163, 0.25);
+}
+
+.nav-tab:hover span {
+  transform: scale(1.03);
+}
+
+.nav-tab:active {
+  background: #171d27;
 }
 
 .nav-tab.active {
-  background: linear-gradient(180deg, #ffae42 0%, #d46d14 100%);
-  border-color: #ffcf7d;
-  color: #160c03;
-  box-shadow: 0 0 18px rgba(255, 158, 44, 0.28);
+  background: #232c3b;
+  border-color: var(--accent-cyan);
+  color: #ffffff;
+  box-shadow:
+    inset 0 0 0 1px rgba(56, 189, 248, 0.28),
+    0 0 14px rgba(56, 189, 248, 0.22);
+}
+
+/* Narrow / mobile screens: collapse buttons into 3-line menu */
+@media (max-width: 860px) {
+  .nav-toggle {
+    display: inline-flex;
+  }
+
+  .main-nav {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    padding: 10px;
+  }
+
+  .main-nav.is-open {
+    display: flex;
+  }
+
+  .nav-tab {
+    width: 100%;
+    min-width: 0;
+    padding: 11px 16px;
+    font-size: 0.95rem;
+  }
 }

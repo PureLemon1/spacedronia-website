@@ -1,6 +1,6 @@
 {
   "name": "SPACEDRONIA",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "contactEmail": "contact@spacedronia.com",
   "headerLogo": "/assets/images/logo_text.png",
   "headerLogoFallback": "/assets/images/logo_text.jpg",
@@ -8,6 +8,36 @@
     "appId": "",
     "url": ""
   },
-  "aboutParagraphs": [],
-  "aboutImages": []
+  "socials": [
+    {
+      "id": "youtube",
+      "label": "YouTube",
+      "handle": "@spacedronia",
+      "url": "https://www.youtube.com/@spacedronia"
+    },
+    {
+      "id": "x",
+      "label": "X",
+      "handle": "@spacedronia",
+      "url": "https://x.com/spacedronia"
+    },
+    {
+      "id": "tiktok",
+      "label": "TikTok",
+      "handle": "@spacedronia",
+      "url": "https://www.tiktok.com/@spacedronia"
+    },
+    {
+      "id": "reddit",
+      "label": "Reddit",
+      "handle": "@spacedronia",
+      "url": "https://www.reddit.com/user/spacedronia"
+    }
+  ],
+  "blueprints": {
+    "apiBase": "",
+    "uploadsEnabled": false,
+    "votingEnabled": false,
+    "lockedMessage": "Upcoming."
+  }
 }

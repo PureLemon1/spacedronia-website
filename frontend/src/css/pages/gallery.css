@@ -15,7 +15,7 @@
 
 .media-card:hover {
   border-color: var(--accent-cyan);
-  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.6), 0 0 18px rgba(56, 189, 248, 0.2);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.55), 0 0 16px rgba(56, 189, 248, 0.18);
 }
 
 .media-card-img-wrap {
@@ -33,6 +33,12 @@
   height: 100%;
   object-fit: cover;
   display: block;
+  transition: transform 0.25s ease;
+}
+
+.media-card:hover .media-card-img-wrap img,
+.media-card:hover .media-card-img-wrap video {
+  transform: scale(1.04);
 }
 
 .media-card-body {
@@ -45,6 +51,12 @@
   font-size: 1rem;
   color: #f0f6ff;
   margin: 4px 0;
+  transition: color 0.16s ease, transform 0.18s ease;
+}
+
+.media-card:hover .media-card-body h3 {
+  color: var(--accent-amber-bright);
+  transform: translateX(2px);
 }
 
 .media-card-body p {
